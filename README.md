@@ -1,6 +1,6 @@
 # RhombixTechnologies_Tasks
 
-This repository contains the completed Data Science & Machine Learning internship tasks for **Rhombix Technologies**.
+This repository contains the completed Machine Learning internship tasks for **Rhombix Technologies**.
 
 ## Project: Credit Scoring Model
 **File:** `Credit_Scoring_Model.ipynb`
